@@ -1,3 +1,4 @@
+import { ThemeControl } from "./ThemeControl";
 import {
   createContext,
   type FormEvent,
@@ -152,8 +153,11 @@ export function Login() {
   return (
     <main className="login-shell">
       <section className="login-card">
-        <div className="brand-mark">SI</div>
-        <h1>Specter</h1>
+        <div className="login-card-top">
+          <img className="brand-mark" src="/core-mark.svg" alt="" />
+          <ThemeControl />
+        </div>
+        <h1>CORE C2</h1>
         <form onSubmit={submit}>
           <label>Username<input name="username" autoComplete="username" required /></label>
           <label>Password<input name="password" type="password" autoComplete="current-password" required /></label>

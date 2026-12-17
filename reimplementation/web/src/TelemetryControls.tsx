@@ -104,7 +104,7 @@ export function TelemetryManagementPanel({ onChanged }: { onChanged?: () => void
       const url = URL.createObjectURL(new Blob([JSON.stringify(report, null, 2)], { type: "application/json" }));
       const link = document.createElement("a");
       link.href = url;
-      link.download = "specter-unified-telemetry-report.json";
+      link.download = "core-c2-unified-telemetry-report.json";
       document.body.append(link);
       try { link.click(); }
       finally {

@@ -1,3 +1,4 @@
+import { ThemeControl } from "./ThemeControl";
 import { type FormEvent, useCallback, useEffect, useState } from "react";
 import { AgentsScreen } from "./Agents";
 import { BuildsScreen } from "./Builds";
@@ -35,7 +36,7 @@ export default function App() {
   return (
     <div className="app-shell">
       <aside className="sidebar">
-        <div className="brand"><div className="brand-mark small">SI</div><strong>Specter</strong></div>
+        <div className="brand"><img className="brand-mark small" src="/core-mark.svg" alt="" /><strong>CORE <span>C2</span></strong></div>
         <nav aria-label="Primary navigation">
           {categories.map((category) => (
             <section key={category}>
@@ -51,7 +52,7 @@ export default function App() {
         <div className="profile"><span>{identity.username}</span><small>{identity.roles.join(", ")}</small><button onClick={logout}>Sign out</button></div>
       </aside>
       <main className="workspace">
-        <header><h1>{selected.label}</h1></header>
+        <header><h1>{selected.label}</h1><ThemeControl /></header>
         <TelemetryConsentBanner />
         <Screen id={screen} />
       </main>
